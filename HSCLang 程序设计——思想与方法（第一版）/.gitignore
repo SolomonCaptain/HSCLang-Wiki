@@ -1,0 +1,16 @@
+# Obsidian 缓存和索引
+.obsidian/cache/
+.obsidian/workspace.json
+.obsidian/workspace
+.obsidian/graph.json
+.obsidian/appearance.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+*.swp
